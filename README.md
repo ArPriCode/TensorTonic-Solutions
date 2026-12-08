@@ -123,6 +123,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Winsorization | Winsorize numeric data by clipping values below and above the requested percentile thresholds. | https://www.tensortonic.com/problems/winsorization |
 | Create Searchable Chunk Embeddings |  | https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
+| Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/arun9696)
 <!-- tensortonic:end -->
